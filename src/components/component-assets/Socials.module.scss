@@ -1,0 +1,25 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  display: flex;
+  justify-content: center;
+  gap: v.$sp-500;
+  position: absolute;
+  bottom: 0;
+  margin: auto;
+  left: 0;
+  right: 0;
+  padding-block-end: v.$sp-600;
+}
+
+svg {
+  fill: v.$bckgrd;
+
+  @include mq.lg {
+    &:hover {
+      fill: v.$highlight;
+      cursor: pointer;
+    }
+  }
+}

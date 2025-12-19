@@ -1,0 +1,124 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  padding: clamp(2.5rem, 2.3239rem + 0.7512vw, 3rem) v.$fluid-gutters 0;
+  position: relative;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  transform-style: preserve-3d;
+
+  &.containerOpen {
+    .logoOpen {
+      --logo-txt: #{v.$txt-secondary};
+      --logo-bkgd: #{v.$txt-secondary};
+      --logo-main: #{v.$bckgrd-nav};
+
+      path,
+      circle {
+        transition: fill 250ms ease-out 100ms;
+      }
+    }
+  }
+
+  @include mq.lg {
+    transform-style: flat;
+  }
+}
+
+.menuToggle {
+  background-color: transparent;
+  border: none;
+
+  @include mq.lg {
+    display: none;
+  }
+}
+
+.offcanvas {
+  position: absolute;
+  z-index: 1;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: color-mix(in srgb, v.$bckgrd-nav, transparent 5%);
+  transform: translateY(-100%);
+  visibility: hidden;
+  transition: all 500ms ease-out;
+
+  @include mq.lg {
+    transform: translate(0);
+    background: transparent;
+    position: static;
+    width: fit-content;
+    height: fit-content;
+    z-index: 100;
+    visibility: visible;
+  }
+}
+
+.offcanvas.open {
+  transform: translateY(0);
+  transform: translateZ(-1px);
+  visibility: visible;
+}
+
+.links {
+  padding: v.$sp-500 v.$sp-400;
+  list-style-type: none;
+  text-transform: uppercase;
+  position: relative;
+  top: 10%;
+
+  @include mq.lg {
+    display: flex;
+    gap: v.$sp-600;
+    padding: 0;
+
+    @include mq.lg {
+      hr {
+        display: none;
+      }
+    }
+  }
+
+  li {
+    padding-block: v.$sp-300;
+    text-align: center;
+    @include t.txt-off-canvas-link;
+    @include mq.lg {
+      @include t.txt-link;
+      padding-block: v.$sp-100;
+    }
+  }
+
+  a {
+    color: v.$txt-secondary;
+    text-decoration: none;
+
+    @include mq.lg {
+      color: v.$txt-primary;
+
+      &:hover {
+        color: v.$highlight;
+      }
+    }
+  }
+
+  button {
+    @include mq.lg-down {
+      @include t.txt-off-canvas-link;
+      text-transform: uppercase;
+      color: v.$bckgrd;
+      background-color: transparent;
+      border: 2px solid v.$bckgrd;
+      width: 100%;
+      margin-block: v.$sp-300;
+    }
+  }
+}

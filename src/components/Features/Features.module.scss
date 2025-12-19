@@ -1,0 +1,149 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  text-align: center;
+
+  @include mq.lg {
+    padding-block-start: v.$sp-800;
+    text-align: left;
+  }
+
+  .intro {
+    margin-inline: v.$fluid-gutters;
+
+    h2 {
+      @include t.txt-heading;
+      color: v.$txt-primary;
+      margin-block-end: v.$sp-200;
+    }
+
+    p {
+      @include t.txt-body;
+      color: v.$txt-primary;
+      max-width: 34.25rem;
+      margin: auto;
+    }
+  }
+}
+
+.featureTabList {
+  margin-block-start: v.$sp-400;
+
+  margin-inline: v.$fluid-gutters;
+
+  @include mq.sm {
+    display: flex;
+  }
+
+  hr {
+    border: 0.5px solid v.$txt-primary;
+    @include mq.sm {
+      display: none;
+    }
+  }
+
+  .btn {
+    @include t.txt-tab-heading;
+    text-transform: capitalize;
+    color: v.$txt-primary;
+    padding-block: v.$sp-200;
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid v.$txt-primary;
+    position: relative;
+  }
+
+  .btn::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 25%;
+    width: 50%;
+    border-bottom: 4px solid v.$highlight;
+    transform: scaleX(0);
+    transition: all 500ms linear;
+    z-index: -1;
+
+    @include mq.sm {
+      width: 100%;
+      left: 0;
+    }
+  }
+
+  .btn.activeTab::after {
+    transform: scaleX(1);
+  }
+}
+
+.featureContentContainer {
+  position: relative;
+  margin-block: v.$sp-500;
+
+  .illustrationContainer {
+    position: relative;
+    margin-block-end: calc(
+      v.$sp-800 + clamp(2.25rem, 1.0616rem + 5.0704vw, 5.625rem)
+    );
+
+    @include mq.lg {
+      padding-block-start: v.$sp-900;
+    }
+
+    img {
+      padding-inline: v.$fluid-gutters;
+    }
+
+    .backdrop {
+      position: absolute;
+      top: clamp(3.125rem, -1.8845rem + 21.374vw, 8.375rem);
+      bottom: clamp(-5.625rem, -1.0616rem + -5.0704vw, -2.25rem);
+      right: clamp(2.375rem, -4.5429rem + 29.5165vw, 9.625rem);
+      left: 0;
+      background-color: v.$brand;
+      border-start-end-radius: 9999px;
+      border-end-end-radius: 9999px;
+      z-index: -1;
+    }
+  }
+
+  .featureContent {
+    position: absolute;
+    transform: translateX(-100%);
+    visibility: hidden;
+    transition: all 750ms ease-out;
+    @include mq.lg {
+      display: flex;
+    }
+
+    .txtContent {
+      margin-inline: v.$fluid-gutters;
+      @include mq.lg {
+        padding-block: v.$sp-1800;
+      }
+      h3,
+      p {
+        max-width: 28rem;
+        color: v.$txt-primary;
+        @include mq.lg {
+          margin-inline-start: 0;
+        }
+      }
+
+      h3 {
+        @include t.txt-heading;
+      }
+      p {
+        margin-block: v.$sp-200;
+        @include t.txt-body;
+      }
+    }
+  }
+
+  .activeContent {
+    transform: translateX(0);
+    visibility: visible;
+  }
+}

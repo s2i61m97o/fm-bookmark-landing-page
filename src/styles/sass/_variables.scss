@@ -1,0 +1,34 @@
+// COLOURS
+
+$bckgrd: var(--color-bckgrd-primary);
+$bckgrd-nav: var(--color-bckgrd-secondary);
+$txt-primary: var(--color-text-primary);
+$txt-secondary: var(--color-text-secondary);
+$brand: var(--color-accent-primary);
+$highlight: var(--color-accent-secondary);
+$btn-secondary: var(--color-bckgrd-btn-secondary);
+$txt-btn-secondary: var(--color-text-btn-secondary);
+
+// SPACING
+
+$sp-100: var(--space-2);
+$sp-200: var(--space-4);
+$sp-300: var(--space-6);
+$sp-400: var(--space-8);
+$sp-500: var(--space-10);
+$sp-600: var(--space-12);
+$sp-700: var(--space-14);
+$sp-800: var(--space-16);
+$sp-900: var(--space-18);
+$sp-1000: var(--space-20);
+$sp-1500: var(--space-30);
+$sp-1800: var(--space-38);
+
+$fluid-gutters: var(--fluid-gutters);
+
+// BREAKPOINTS
+
+$bp-sm: 600px;
+$bp-medium: 900px;
+$bp-lg: 1200px;
+$bp-xl: 1800px;

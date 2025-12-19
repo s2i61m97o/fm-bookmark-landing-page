@@ -1,0 +1,12 @@
+@use "../../styles/sass/variables" as v;
+
+.logoSvg {
+  --logo-txt: #{v.$txt-primary};
+  --logo-bkgd: #{v.$brand};
+  --logo-main: #{v.$bckgrd};
+
+  path,
+  circle {
+    transition: fill 250ms ease-out 500ms;
+  }
+}

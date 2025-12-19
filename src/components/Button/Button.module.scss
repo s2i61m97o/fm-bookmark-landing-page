@@ -1,0 +1,53 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.btn {
+  padding: v.$sp-100 v.$sp-300;
+  border-radius: 5px;
+  @include t.txt-link;
+  color: v.$txt-secondary;
+  border: none;
+  text-transform: capitalize;
+  text-wrap: nowrap;
+
+  @include mq.lg {
+    padding-inline: v.$sp-400;
+
+    &:hover {
+      cursor: pointer;
+    }
+  }
+}
+
+.primary {
+  background-color: v.$brand;
+
+  &:hover {
+    background-color: v.$bckgrd;
+    color: v.$brand;
+    outline: 2px solid v.$brand;
+  }
+}
+
+.secondary {
+  background-color: v.$btn-secondary;
+  color: v.$txt-primary;
+  border: none;
+
+  &:hover {
+    background-color: v.$bckgrd;
+    color: v.$txt-btn-secondary;
+    outline: 2px solid v.$txt-btn-secondary;
+  }
+}
+
+.highlight {
+  background-color: v.$highlight;
+
+  &:hover {
+    background-color: v.$bckgrd;
+    color: v.$highlight;
+    outline: 2px solid v.$highlight;
+  }
+}

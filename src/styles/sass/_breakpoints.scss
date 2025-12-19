@@ -1,0 +1,27 @@
+@use "./variables" as v;
+
+@mixin sm {
+  @media (min-width: v.$bp-sm) {
+    @content;
+  }
+}
+@mixin md {
+  @media (min-width: v.$bp-medium) {
+    @content;
+  }
+}
+@mixin lg {
+  @media (min-width: v.$bp-lg) {
+    @content;
+  }
+}
+@mixin lg-down {
+  @media (max-width: v.$bp-lg) {
+    @content;
+  }
+}
+@mixin xl {
+  @media (min-width: v.$bp-xl) {
+    @content;
+  }
+}
