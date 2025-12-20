@@ -7,11 +7,11 @@
 
   @include mq.lg {
     padding-block-start: v.$sp-800;
-    text-align: left;
   }
 
   .intro {
     margin-inline: v.$fluid-gutters;
+    
 
     h2 {
       @include t.txt-heading;
@@ -23,18 +23,24 @@
       @include t.txt-body;
       color: v.$txt-primary;
       max-width: 34.25rem;
-      margin: auto;
+      margin-inline: auto;
     }
   }
 }
 
 .featureTabList {
   margin-block-start: v.$sp-400;
-
   margin-inline: v.$fluid-gutters;
 
   @include mq.sm {
     display: flex;
+    margin-inline: v.$fluid-gutters;
+    text-wrap: nowrap;
+  }
+
+  @include mq.lg {
+    max-width: 50%;
+    margin-inline: auto;
   }
 
   hr {
@@ -48,12 +54,16 @@
     @include t.txt-tab-heading;
     text-transform: capitalize;
     color: v.$txt-primary;
-    padding-block: v.$sp-200;
+    padding: v.$sp-200;
     width: 100%;
     background-color: transparent;
     border: none;
     border-bottom: 1px solid v.$txt-primary;
     position: relative;
+
+    @include mq.sm {
+      width: 33%;
+    }
   }
 
   .btn::after {
@@ -89,18 +99,26 @@
     );
 
     @include mq.lg {
-      padding-block-start: v.$sp-900;
+      margin: 0;
+      flex-basis: 60%;
+      display: flex;
+      justify-content: end;
     }
 
     img {
       padding-inline: v.$fluid-gutters;
+      width: 100%;
+      @include mq.lg {
+        padding-inline-end: 0;
+        width: auto;
+      }
     }
 
     .backdrop {
       position: absolute;
-      top: clamp(3.125rem, -1.8845rem + 21.374vw, 8.375rem);
-      bottom: clamp(-5.625rem, -1.0616rem + -5.0704vw, -2.25rem);
-      right: clamp(2.375rem, -4.5429rem + 29.5165vw, 9.625rem);
+      top: clamp(2.25rem, -0.4933rem + 11.7048vw, 5.125rem);
+      bottom: clamp(-5.625rem, 0.9704rem + -13.7405vw, 2.25rem);
+      right: v.$sp-1800;
       left: 0;
       background-color: v.$brand;
       border-start-end-radius: 9999px;
@@ -114,6 +132,8 @@
     transform: translateX(-100%);
     visibility: hidden;
     transition: all 750ms ease-out;
+    width: 100%;
+
     @include mq.lg {
       display: flex;
     }
@@ -121,11 +141,13 @@
     .txtContent {
       margin-inline: v.$fluid-gutters;
       @include mq.lg {
-        padding-block: v.$sp-1800;
+        padding-block-start: v.$sp-1800;
+        text-align: left;
       }
       h3,
       p {
         max-width: 28rem;
+        margin: auto;
         color: v.$txt-primary;
         @include mq.lg {
           margin-inline-start: 0;

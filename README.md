@@ -1,6 +1,6 @@
 # Frontend Mentor - Bookmark landing page solution
 
-This is a solution to the [Bookmark landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/bookmark-landing-page-5d0b588a9edda32581d29158). Frontend Mentor challenges help you improve your coding skills by building realistic projects. 
+This is a solution to the [Bookmark landing page challenge on Frontend Mentor](https://www.frontendmentor.io/challenges/bookmark-landing-page-5d0b588a9edda32581d29158). Frontend Mentor challenges help you improve your coding skills by building realistic projects.
 
 ## Table of contents
 
@@ -53,23 +53,23 @@ Users should be able to:
 
 ### My approach
 
-For this project I decided to attempt a more professional workflow/system. I could have had this project done in a much shorter time with how I have tackled previous projects, but I decided I wanted to begin completing projects in the most professional manor I can. To do this I decided on creating a React project, as I would like to be comfortable with React, but starting to use CSS modules for the styling to local scope styles onto components. 
+For this project I decided to attempt a more professional workflow/system. I could have had this project done in a much shorter time with how I have tackled previous projects, but I decided I wanted to begin completing projects in the most professional manor I can. To do this I decided on creating a React project, as I want to become proficient in React, but starting to use CSS modules for the styling to local scope styles onto components.
 
 ### What I learned
 
-CSS modules scope locally, a `.module.css` - or in this project as I use SASS, a `.module.scss` - file in imported to the component's JSX file, therefore it is much less likely to come across styling conflicts within styling. 
+CSS modules scope locally, a `.module.css` - or in this project as I use SASS, a `.module.scss` - file is imported to the component's JSX file, with it's only concern being the elements in the content of the JSX file, therefore preventing style conflicts across the whole project.
+
 
 ### Continued development
 
-In the next project I will use 'utility classes' for those common, reused style rules. 
+In the next project I will use 'utility classes' for those common, reused style rules.
+
+I will also improve my Git workflow - when to commit changes and what the commit messages actually contain. 
 
 ### Useful resources
-
-
 
 ## Author
 
 - Website - [Add your name here](https://www.your-site.com)
 - Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
 - Twitter - [@yourusername](https://www.twitter.com/yourusername)
-
