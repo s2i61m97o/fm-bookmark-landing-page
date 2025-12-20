@@ -89,8 +89,9 @@
 }
 
 .featureContentContainer {
-  position: relative;
+  display: grid;
   margin-block: v.$sp-500;
+
 
   .illustrationContainer {
     position: relative;
@@ -128,7 +129,7 @@
   }
 
   .featureContent {
-    position: absolute;
+    grid-area: 1 / 1;
     transform: translateX(-100%);
     visibility: hidden;
     transition: all 750ms ease-out;
