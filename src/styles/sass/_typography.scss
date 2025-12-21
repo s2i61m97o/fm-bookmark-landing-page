@@ -1,5 +1,3 @@
-
-
 @mixin txt-heading-lg {
   font-size: var(--text-5xl);
   font-weight: var(--font-medium);
@@ -34,7 +32,6 @@
   line-height: var(--leading-loose);
 }
 
-
 @mixin txt-call-to-action {
   font-size: var(--fluid-cta);
   font-weight: var(--dynamic-weight);
@@ -43,21 +40,33 @@
 }
 
 @mixin txt-off-canvas-link {
-    font-size: var(--text-xl);
-    font-weight: var(--font-normal);
-    letter-spacing: 2.31px;
+  font-size: var(--text-xl);
+  font-weight: var(--font-normal);
+  letter-spacing: 2.31px;
 }
 
 @mixin txt-accordion-body {
-    font-size: var(--fluid-body);
-    font-weight: var(--font-light);
-    line-height: clamp(1.65rem, 1.4387rem + 0.9014vw, 2.25rem);
-    letter-spacing: clamp(0rem, -0.11rem + 0.4695vw, 0.3125rem);
+  font-size: var(--fluid-body);
+  font-weight: var(--font-light);
+  line-height: clamp(1.65rem, 1.4387rem + 0.9014vw, 2.25rem);
+  letter-spacing: clamp(0rem, -0.11rem + 0.4695vw, 0.3125rem);
 }
 
 @mixin text-error {
-    font-size: var(--text-xxs);
-    font-weight: var(--font-medium);
-    line-height: 1.2;
-    font-style: italic;
+  font-size: var(--text-xxs);
+  font-weight: var(--font-medium);
+  line-height: 1.2;
+  font-style: italic;
+}
+
+@mixin txt-card-heading {
+  font-size: var(--fluid-card-heading);
+  font-weight: var(--font-medium);
+  line-height: clamp(1.1875rem, 2.7753rem + -3.3079vw, 2rem);
+}
+
+@mixin txt-card-body {
+  font-size: var(--fluid-card-body);
+  font-weight: var(--font-medium);
+  line-height: clamp(1.5rem, 1.0229rem + 2.0356vw, 2rem);
 }

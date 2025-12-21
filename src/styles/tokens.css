@@ -68,7 +68,17 @@
     0.9155rem + 0.0939vw,
     var(--text-base)
   );
-  --fluid-btn: clamp(var(--text-md), 0.9595rem + -0.0939vw, var(--text-sm));
+  --fluid-btn: clamp(0.875rem, 1.1193rem + -0.5089vw, 1rem);
+  --fluid-card-heading: clamp(
+    var(--text-xl),
+    1.7385rem + -1.0178vw,
+    var(--text-2xl)
+  );
+  --fluid-card-body: clamp(
+    var(--text-sm),
+    1.1193rem + -0.5089vw,
+    var(--text-base)
+  );
   --fluid-cta: clamp(var(--text-xs), 0.706rem + 0.1878vw, var(--text-sm));
 
   /* Line Heights */
@@ -90,7 +100,8 @@
   --dynamic-weight: clamp(500, 464.79 + 9.39vw, 600);
 
   /* RESPONSIVE BREAKPOINTS */
-  --breakpoint-sm: 600px;
+  --breakpoint-xs: 600px;
+  --breakpoint-sm: 768px;
   --breakpoint-md: 900px;
   --breakpoint-lg: 1200px;
   --breakpoint-xl: 1800px;

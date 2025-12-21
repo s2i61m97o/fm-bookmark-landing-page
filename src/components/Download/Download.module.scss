@@ -1,0 +1,106 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  margin-inline: v.$fluid-gutters;
+  text-align: center;
+
+  @include mq.lg {
+    margin-block: calc(10rem + clamp(2.25rem, 1.0616rem + 5.0704vw, 5.625rem));
+  }
+
+  h3 {
+    @include t.txt-heading;
+    color: v.$txt-primary;
+    margin-block-end: v.$sp-200;
+
+    + p {
+      @include t.txt-body;
+      color: v.$txt-primary;
+      margin-inline: v.$sp-400;
+      
+      @include mq.lg{
+        max-width: 50%;
+        margin-inline: auto;
+      }
+    }
+  }
+}
+
+.cardContainer {
+  margin-block: v.$sp-500;
+
+  @include mq.sm {
+    display: flex;
+    gap: v.$sp-100;
+    justify-content: center;
+    margin-block-start: v.$sp-800;
+  }
+
+  @include mq.lg {
+    gap: v.$sp-400;
+    margin-block-start: v.$sp-600;
+  }
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  margin-block-end: v.$sp-500;
+  padding-block: v.$sp-400;
+  border-radius: 5px;
+  box-shadow: 0 1px 1px v.$btn-secondary, 0 2px 2px v.$btn-secondary,
+    0 4px 4px v.$btn-secondary, 0 8px 8px v.$btn-secondary,
+    0 16px 16px v.$btn-secondary;
+
+  @include mq.sm {
+    padding-inline: 0;
+  }
+
+  @include mq.lg {
+    transform: translateY(v.$sp-500);
+
+    &:first-child {
+      transform: translateY(0);
+    }
+
+    &:last-child {
+      transform: translateY(calc(v.$sp-500 * 2));
+    }
+  }
+
+  .logo {
+    margin-inline: auto;
+    width: 100px;
+    height: 100px;
+  }
+
+  .dots {
+    margin-block: v.$sp-300;
+  }
+
+  h4 {
+    @include t.txt-card-heading;
+    margin-block-start: v.$sp-400;
+  }
+
+  p {
+    margin-block: v.$sp-100;
+    @include t.txt-card-body;
+  }
+
+  button {
+    margin-inline: v.$sp-300;
+
+    @include mq.sm {
+      margin-inline: v.$sp-100;
+      padding-inline: v.$sp-100;
+    }
+
+    @include mq.lg {
+      margin-inline: v.$sp-300;
+    }
+  }
+}

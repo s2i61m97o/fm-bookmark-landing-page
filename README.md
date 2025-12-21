@@ -15,9 +15,6 @@ This is a solution to the [Bookmark landing page challenge on Frontend Mentor](h
   - [Continued development](#continued-development)
   - [Useful resources](#useful-resources)
 - [Author](#author)
-- [Acknowledgments](#acknowledgments)
-
-**Note: Delete this note and update the table of contents based on what sections you keep.**
 
 ## Overview
 
@@ -57,14 +54,21 @@ For this project I decided to attempt a more professional workflow/system. I cou
 
 ### What I learned
 
+#### CSS Modules
+
 CSS modules scope locally, a `.module.css` - or in this project as I use SASS, a `.module.scss` - file is imported to the component's JSX file, with it's only concern being the elements in the content of the JSX file, therefore preventing style conflicts across the whole project.
 
+#### CSS Grid to maintain a height
+
+CSS Grid can be used to maintain a consistent height between transitioned carousel items.
+
+Initially I was using `position: absolute` in the feature section to transition the different slides into the same space and it worked. Until I moved onto the next section below, and when I rendered the download section it appeared behind the slides of the feature section. I could have set a fixed height on the feature section to overcome this -
 
 ### Continued development
 
 In the next project I will use 'utility classes' for those common, reused style rules.
 
-I will also improve my Git workflow - when to commit changes and what the commit messages actually contain. 
+I will also improve my Git workflow - when to commit changes and what the commit messages actually contain.
 
 ### Useful resources
 
