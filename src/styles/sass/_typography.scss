@@ -49,7 +49,7 @@
   font-size: var(--fluid-body);
   font-weight: var(--font-light);
   line-height: clamp(1.65rem, 1.4387rem + 0.9014vw, 2.25rem);
-  letter-spacing: clamp(0rem, -0.11rem + 0.4695vw, 0.3125rem);
+  // letter-spacing: clamp(0rem, -0.11rem + 0.4695vw, 0.3125rem);
 }
 
 @mixin text-error {

@@ -1,0 +1,57 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  margin-inline: auto;
+  text-align: center;
+  width: calc(100% - calc(v.$fluid-gutters * 2));
+  max-width: 540px;
+
+  h2 {
+    @include t.txt-heading;
+    text-wrap: wrap;
+  }
+
+  p {
+    @include t.txt-body;
+    margin-block: v.$sp-200 v.$sp-700;
+  }
+
+  button {
+    margin-block: v.$sp-700;
+}
+}
+
+.accordion {
+  text-align: left;
+
+  details {
+    padding-inline-end: v.$sp-300;
+
+  }
+
+  details:open {
+    .toggleOpen {
+      --logo-color: #{v.$highlight};
+      transform: rotateX(180deg);
+    }
+  }
+
+  summary {
+    @include t.txt-body;
+    color: v.$txt-primary;
+    margin-block: v.$sp-200;
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  p {
+    @include t.txt-accordion-body;
+    color: v.$txt-primary;
+  }
+}
+
+

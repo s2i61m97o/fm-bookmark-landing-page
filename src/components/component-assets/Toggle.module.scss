@@ -1,0 +1,7 @@
+@use "../../styles/sass/variables" as v;
+
+.toggleSvg {
+    --logo-color: #{v.$brand};
+
+    transition: all 500ms linear;
+}
