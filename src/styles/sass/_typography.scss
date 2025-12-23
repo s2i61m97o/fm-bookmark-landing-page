@@ -52,7 +52,7 @@
   // letter-spacing: clamp(0rem, -0.11rem + 0.4695vw, 0.3125rem);
 }
 
-@mixin text-error {
+@mixin txt-error {
   font-size: var(--text-xxs);
   font-weight: var(--font-medium);
   line-height: 1.2;
