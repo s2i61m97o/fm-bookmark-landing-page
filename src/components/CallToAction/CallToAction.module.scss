@@ -13,7 +13,7 @@
     margin: 0 auto;
   }
 
-  > p {
+  p {
     @include t.txt-call-to-action;
   }
 
@@ -21,70 +21,83 @@
     @include t.txt-heading;
     margin-block-end: v.$sp-400;
   }
+}
 
-  form {
-    display: flex;
-    flex-direction: column;
-    gap: v.$sp-200;
+form {
+  display: flex;
+  flex-direction: column;
+  gap: v.$sp-200;
+  width: 100%;
+  position: relative;
+
+  @include mq.sm {
+    flex-direction: row;
+    justify-content: center;
+  }
+
+  .error {
+    border-radius: 5px;
+    min-width: 300px;
+    text-align: left;
+    border: 5px solid transparent;
+    background-color: transparent;
+    padding-inline: v.$sp-200;
+    padding-block-start: v.$sp-100;
+    height: 75px;
     width: 100%;
+    display: flex;
+    align-items: flex-end;
+    transition: all 250ms ease-out;
+    color: transparent;
     position: relative;
 
-    @include mq.sm {
-      flex-direction: row;
-      justify-content: center;
-    }
-
-    .error {
+    p {
       @include t.txt-error;
-      border-radius: 5px;
-      min-width: 300px;
-      text-align: left;
-      border: 5px solid transparent;
-      background-color: transparent;
-      padding-inline: v.$sp-200;
-      padding-block-start: v.$sp-100;
-      height: 75px;
-      width: 100%;
-      display: flex;
-      align-items: flex-end;
-      transition: all 250ms ease-out;
-      color: transparent;
-      position: relative;
-
-      img {
-        position: absolute;
-        right: 1rem;
-        top: 25%;
-        opacity: 0;
-        transition: all 250ms ease-out;
-      }
     }
 
-    .error.active {
-      border: 5px solid v.$highlight;
-      background-color: v.$highlight;
-      color: v.$txt-secondary;
-
-      img {
-        opacity: 1;
-      }
-    }
-
-    input {
-      border-radius: 5px;
-      border: none;
-      padding: v.$sp-150 v.$sp-200;
-      @include t.txt-body;
-      font-size: 15px;
-      width: 100%;
-      max-width: 311px;
+    img {
       position: absolute;
-      left: 0;
-      top: 0;
+      right: 1rem;
+      top: 25%;
+      opacity: 0;
+      transition: all 250ms ease-out;
     }
+  }
 
-    button {
-      padding-inline: v.$sp-300;
+  .error.active {
+    border: 5px solid v.$highlight;
+    background-color: v.$highlight;
+    color: v.$txt-secondary;
+
+    img {
+      opacity: 1;
+    }
+  }
+
+  input {
+    border-radius: 5px;
+    border: none;
+    padding: v.$sp-150 v.$sp-200;
+    @include t.txt-body;
+    font-size: 15px;
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+
+    @include mq.sm {
+      max-width: 311px;
+    }
+  }
+
+  button {
+    padding-inline: v.$sp-300;
+    padding-block: v.$sp-150;
+    max-height: max-content;
+    margin-block-start: 4px;
+
+    @include mq.sm {
+      align-self: flex-start;
     }
   }
 }

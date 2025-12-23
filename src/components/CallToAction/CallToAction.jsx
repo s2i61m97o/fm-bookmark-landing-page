@@ -9,7 +9,14 @@ export default function CallToAction() {
 
   function onSubmit(e) {
     e.preventDefault();
-    console.log(e);
+    const formData = new FormData(e.target);
+    const data = Object.fromEntries(formData);
+    const emailRegex = /^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\.[a-zA-Z]{2,}$/;
+    if (!emailRegex.test(data.email)) {
+      setActiveError(true);
+    } else {
+      setActiveError(false);
+    }
   }
 
   console.log(activeError);
@@ -19,18 +26,18 @@ export default function CallToAction() {
       <div>
         <p>35,000+ already joined</p>
         <h2>Stay up-to-date with what we're doing</h2>
-        <form action="submit">
+        <form method="post" onSubmit={onSubmit}>
           <div className={clsx(styles.error, activeError && styles.active)}>
             <p>Whoops, make sure it's an email!</p>
             <input
-              type="email"
+              // type="email"
               placeholder="Enter your email address"
               name="email"
             />
             <img src={errorIcon} />
           </div>
 
-          <Button variant="highlight" type="Submit" clickFunction={onSubmit}>
+          <Button variant="highlight" type="Submit">
             Contact Us
           </Button>
         </form>
