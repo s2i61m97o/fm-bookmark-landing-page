@@ -21,6 +21,9 @@
       path,
       circle {
         transition: fill 250ms ease-out 100ms;
+        @media (prefers-reduced-data: reduce) {
+        transition: none;
+    }
       }
     }
   }
@@ -50,6 +53,9 @@
   transform: translateY(-100%);
   visibility: hidden;
   transition: all 500ms ease-out;
+  @media (prefers-reduced-data: reduce) {
+        transition: none;
+    }
 
   @include mq.lg {
     transform: translate(0);

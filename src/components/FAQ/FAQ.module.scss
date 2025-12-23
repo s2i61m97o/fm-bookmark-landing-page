@@ -20,7 +20,7 @@
 
   button {
     margin-block: v.$sp-700;
-}
+  }
 }
 
 .accordion {
@@ -28,10 +28,10 @@
 
   details {
     padding-inline-end: v.$sp-300;
-
   }
 
   details:open {
+
     .toggleOpen {
       --logo-color: #{v.$highlight};
       transform: rotateX(180deg);
@@ -53,5 +53,3 @@
     color: v.$txt-primary;
   }
 }
-
-

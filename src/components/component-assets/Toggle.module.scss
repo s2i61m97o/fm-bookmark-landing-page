@@ -2,6 +2,9 @@
 
 .toggleSvg {
     --logo-color: #{v.$brand};
-
     transition: all 500ms linear;
+
+    @media (prefers-reduced-data: reduce) {
+        transition: none;
+    }
 }

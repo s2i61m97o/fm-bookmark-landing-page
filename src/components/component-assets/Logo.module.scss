@@ -8,5 +8,8 @@
   path,
   circle {
     transition: fill 250ms ease-out 500ms;
+    @media (prefers-reduced-data: reduce) {
+        transition: none;
+    }
   }
 }

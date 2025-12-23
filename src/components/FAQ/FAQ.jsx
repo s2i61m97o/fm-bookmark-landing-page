@@ -34,7 +34,9 @@ export default function FAQ() {
             {faq.question}
             <Toggle openClass={styles.toggleOpen} />
           </summary>
-          <p className={styles.content}>{faq.answer}</p>
+          <div className={styles.contentWrap}>
+            <p className={styles.content}>{faq.answer}</p>
+          </div>
         </details>
         <hr />
       </span>

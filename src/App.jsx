@@ -11,11 +11,13 @@ function App() {
   return (
     <>
       <Navbar />
-      <Hero />
-      <Features />
-      <Download />
-      <FAQ />
-      <CallToAction />
+      <main>
+        <Hero />
+        <Features />
+        <Download />
+        <FAQ />
+        <CallToAction />
+      </main>
       <Footer />
     </>
   );
