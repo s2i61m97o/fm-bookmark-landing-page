@@ -1,0 +1,67 @@
+@use "../../styles/sass/variables" as v;
+@use "../../styles/sass/typography" as t;
+@use "../../styles/sass/breakpoints" as mq;
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: v.$sp-400;
+  padding: v.$fluid-gutters;
+  background-color: v.$bckgrd-nav;
+
+  @include mq.sm {
+    flex-direction: row;
+    justify-content: space-between;
+    padding-block: v.$sp-400;
+  }
+
+  @include mq.lg {
+    justify-content: flex-start;
+    gap: v.$sp-800;
+  }
+
+  .logoFooter {
+    --logo-txt: #{v.$txt-secondary};
+  }
+
+  ul {
+
+    padding-block: v.$sp-600;
+
+    @include mq.sm {
+        display: flex;
+        gap: v.$sp-300;
+        padding-block: 0;
+    }
+    li {
+      @include t.txt-link;
+      padding-block: 0 v.$sp-300;
+      @include mq.sm {
+        padding-block: 0;
+      }
+      @include mq.lg {
+        a {
+            color: v.$txt-secondary;
+
+        }
+      }
+    }
+    hr {
+      display: none;
+    }
+  }
+
+  div {
+    position: static;
+
+    @include mq.sm {
+        padding: 0;
+        margin: 0;
+    }
+
+    @include mq.lg {
+        margin-inline-start: auto;
+    }
+  }
+}
