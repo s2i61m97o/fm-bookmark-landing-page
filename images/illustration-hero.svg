@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="40.15533980582524 0 577.6893203883495 385.776" style="max-height: 500px" width="577.6893203883495" height="385.776">
+<g id="Content Container">
+<g id="Content Container_2">
+<g id="Content Container_3">
+<g filter="url(#filter0_d_8067_1410)" id="Large Rectangle">
+<rect fill="#777777" rx="26" height="385" width="578" y="0.5" x="40"/>
+</g>
+<rect fill="url(#paint0_linear_8067_1410)" rx="25" height="381.865" width="574.23" y="2.5" x="42" id="Large Rectangle_2"/>
+<g id="Content Container_4">
+<rect fill="#2A2A2A" rx="5" height="353.756" width="471.463" y="16.8029" x="94.0304" opacity="0.1" id="Mask"/>
+<rect fill="#E8EAF6" rx="8" height="346" width="536" y="19.8029" x="61.0304" id="Mask_2"/>
+<mask height="347" width="537" y="19" x="61" maskUnits="userSpaceOnUse" style="mask-type:luminance" id="mask0_8067_1410">
+<rect fill="white" rx="8" height="346" width="536" y="19.8029" x="61.0304" id="Mask_3"/>
+</mask>
+<g mask="url(#mask0_8067_1410)">
+<g id="Header Container">
+<rect fill="#5267DF" height="59" width="547" y="20" x="57.5" id="Large Rectangle_3"/>
+<g id="Header Content">
+<circle fill="white" r="16" cy="50" cx="99.5" opacity="0.244768" id="Oval"/>
+<circle fill="white" r="16" cy="50" cx="560.5" opacity="0.104399" id="Oval Copy"/>
+<g id="Header Text">
+<rect fill="white" rx="3" height="6" width="120" y="40" x="130.5" opacity="0.75" id="Large Rectangle_4"/>
+<rect fill="white" rx="3" height="6" width="64" y="54" x="130.5" opacity="0.25" id="Small Rectangle"/>
+</g>
+</g>
+</g>
+<g id="Content Container_5">
+<rect fill="white" rx="8" height="316" width="261" y="112.803" x="118.03" id="Large Rectangle_5"/>
+<rect fill="white" rx="8" height="316" width="128" y="112.803" x="413.03" id="Small Rectangle_2"/>
+<rect fill="#242A45" rx="3" height="6" width="120" y="151" x="196.5" opacity="0.5" id="Large Rectangle_6"/>
+</g>
+</g>
+</g>
+</g>
+</g>
+<g id="Content Container_6">
+<circle fill="#F98E5D" r="16" cy="161" cx="165.5" id="Oval_2"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="135" x="433.5" opacity="0.25" id="Large Rectangle_7"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="155" x="433.5" opacity="0.25" id="Large Rectangle_8"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="175" x="433.5" opacity="0.25" id="Large Rectangle_9"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="195" x="433.5" opacity="0.25" id="Large Rectangle_10"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="229" x="433.5" opacity="0.25" id="Large Rectangle_11"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="249" x="433.5" opacity="0.25" id="Large Rectangle_12"/>
+<rect fill="#242A45" rx="3" height="6" width="88" y="269" x="433.5" opacity="0.25" id="Large Rectangle_13"/>
+<rect fill="#242A45" rx="3" height="6" width="64" y="165" x="196.5" opacity="0.25" id="Small Rectangle_3"/>
+</g>
+<g id="Group">
+<circle fill="#6AC6D6" r="16" cy="217" cx="165.5" id="Oval_3"/>
+<rect fill="#242A45" rx="3" height="6" width="120" y="207" x="196.5" opacity="0.5" id="Large Rectangle_14"/>
+<rect fill="#242A45" rx="3" height="6" width="64" y="221" x="196.5" opacity="0.25" id="Small Rectangle_4"/>
+</g>
+<g id="Group_2">
+<circle fill="#A47ED4" r="16" cy="273" cx="165.5" id="Oval_4"/>
+<rect fill="#242A45" rx="3" height="6" width="120" y="263" x="196.5" opacity="0.5" id="Large Rectangle_15"/>
+<rect fill="#242A45" rx="3" height="6" width="64" y="277" x="196.5" opacity="0.25" id="Small Rectangle_5"/>
+</g>
+<g id="Group_3">
+<circle fill="#EC7878" r="16" cy="329" cx="165.5" id="Oval_5"/>
+<rect fill="#242A45" rx="3" height="6" width="120" y="319" x="196.5" opacity="0.5" id="Large Rectangle_16"/>
+<rect fill="#242A45" rx="3" height="6" width="64" y="333" x="196.5" opacity="0.25" id="Small Rectangle_6"/>
+</g>
+</g>
+<defs>
+<filter color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse" height="465" width="658" y="-9.5" x="0" id="filter0_d_8067_1410">
+<feFlood result="BackgroundImageFix" flood-opacity="0"/>
+<feColorMatrix result="hardAlpha" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" type="matrix" in="SourceAlpha"/>
+<feOffset dy="30"/>
+<feGaussianBlur stdDeviation="20"/>
+<feColorMatrix values="0 0 0 0 0.182433 0 0 0 0 0.230633 0 0 0 0 0.506058 0 0 0 0.05 0" type="matrix"/>
+<feBlend result="effect1_dropShadow_8067_1410" in2="BackgroundImageFix" mode="normal"/>
+<feBlend result="shape" in2="effect1_dropShadow_8067_1410" in="SourceGraphic" mode="normal"/>
+</filter>
+<linearGradient gradientUnits="userSpaceOnUse" y2="-314.444" x2="547.825" y1="196.406" x1="887.542" id="paint0_linear_8067_1410">
+<stop stop-color="#151515"/>
+<stop stop-color="#3D3D3D" offset="1"/>
+</linearGradient>
+</defs>
+</svg>
