@@ -1,4 +1,4 @@
-import {useState} from "react";
+import {useEffect, useState} from "react";
 import Logo from "../component-assets/Logo";
 import hamburgerIcon from "/images/icon-hamburger.svg";
 import closeIcon from "/images/icon-close.svg";
@@ -12,6 +12,22 @@ export default function Navbar() {
   function toggleMenu() {
     setMenuOpen((prev) => !prev);
   }
+
+  useEffect(() => {
+    if (typeof document === "undefined") return;
+    if (menuOpen) {
+      document.body.classList.add("no-scroll");
+      // document.querySelector("html").classList.add("no-scroll");
+    } else {
+      document.body.classList.remove("no-scroll");
+      // document.querySelector("html").classList.remove("no-scroll");
+    }
+
+    return () => {
+      document.body.classList.remove(styles.noScroll);
+      // document.querySelector("html").classList.remove(styles.noScroll);
+    };
+  }, [menuOpen]);
 
   return (
     <>

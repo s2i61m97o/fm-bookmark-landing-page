@@ -11,7 +11,6 @@
 
   .intro {
     margin-inline: v.$fluid-gutters;
-    
 
     h2 {
       @include t.txt-heading;
@@ -41,6 +40,12 @@
   @include mq.lg {
     max-width: 50%;
     margin-inline: auto;
+
+    button {
+      &:hover {
+        color: v.$highlight;
+      }
+    }
   }
 
   hr {
@@ -77,7 +82,7 @@
     transition: all 500ms linear;
     z-index: -1;
     @media (prefers-reduced-data: reduce) {
-        transition: none;
+      transition: none;
     }
 
     @include mq.sm {
@@ -95,7 +100,6 @@
   display: grid;
   margin-block: v.$sp-500;
 
-
   .illustrationContainer {
     position: relative;
     margin-block-end: calc(
@@ -112,6 +116,7 @@
     img {
       padding-inline: v.$fluid-gutters;
       width: 100%;
+      height: auto;
       @include mq.lg {
         padding-inline-end: 0;
         width: auto;
@@ -139,7 +144,7 @@
     width: 100%;
 
     @media (prefers-reduced-data: reduce) {
-        transition: none;
+      transition: none;
     }
 
     @include mq.lg {

@@ -19,8 +19,6 @@ export default function CallToAction() {
     }
   }
 
-  console.log(activeError);
-
   return (
     <section className={styles.container}>
       <div>

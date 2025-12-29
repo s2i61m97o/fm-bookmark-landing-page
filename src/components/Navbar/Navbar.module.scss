@@ -22,8 +22,8 @@
       circle {
         transition: fill 250ms ease-out 100ms;
         @media (prefers-reduced-data: reduce) {
-        transition: none;
-    }
+          transition: none;
+        }
       }
     }
   }
@@ -44,7 +44,7 @@
 
 .offcanvas {
   position: fixed;
-  z-index: 1;
+  z-index: 50;
   top: 0;
   left: 0;
   width: 100vw;
@@ -54,8 +54,8 @@
   visibility: hidden;
   transition: all 500ms ease-out;
   @media (prefers-reduced-data: reduce) {
-        transition: none;
-    }
+    transition: none;
+  }
 
   @include mq.lg {
     transform: translate(0);
@@ -126,5 +126,12 @@
       width: 100%;
       margin-block: v.$sp-300;
     }
+  }
+}
+
+:global {
+  .no-scroll {
+    position: fixed;
+    overflow: hidden;
   }
 }

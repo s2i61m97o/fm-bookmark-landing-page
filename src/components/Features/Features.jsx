@@ -2,6 +2,7 @@ import {useState} from "react";
 import clsx from "clsx";
 import styles from "./Features.module.scss";
 import Button from "../Button/Button";
+import featureData from "../../assets/features";
 
 export default function Features() {
   const [activeTab, setActiveTab] = useState(1);
@@ -10,42 +11,13 @@ export default function Features() {
     setActiveTab(tab);
   }
 
-  const featureData = [
-    {
-      tab: 1,
-      btnTxt: "simple bookmarking",
-      title: "Bookmark in one click",
-      content:
-        "Organize your bookmarks however you like. Our simple drag-and-drop interface gives you complete control over how you manage your favourite sites.",
-      img: "/images/illustration-features-tab-1.svg",
-      alt: "one click illustration"
-    },
-    {
-      tab: 2,
-      btnTxt: "speedy searching",
-      title: "Intelligent search",
-      content:
-        "Our powerful search feature will help you find saved sites in no time at all. No need to trawl through all of your bookmarks.",
-      img: "/images/illustration-features-tab-2.svg",
-      alt: "intelligent search illustration"
-    },
-    {
-      tab: 3,
-      btnTxt: "easy sharing",
-      title: "Share your bookmarks",
-      content:
-        "Easily share your bookmarks and collections with others. Create a shareable link that you can send at the click of a button.",
-      img: "/images/illustration-features-tab-3.svg",
-      alt: "share illustration"
-    },
-  ];
-
   const featureBtns = featureData.map((f) => {
     return (
       <button
         key={f.tab}
         className={clsx(styles.btn, activeTab === f.tab && styles.activeTab)}
         onClick={() => showTab(f.tab)}
+        aria-label={f.btnTxt}
       >
         {f.btnTxt}
       </button>
@@ -62,13 +34,13 @@ export default function Features() {
         )}
       >
         <div className={styles.illustrationContainer}>
-          <img src={f.img} alt={f.alt}/>
+          <img src={f.img} alt={f.alt} />
           <div className={styles.backdrop}></div>
         </div>
         <div className={styles.txtContent}>
-            <h3>{f.title}</h3>
-            <p>{f.content}</p>
-            <Button variant="primary">more info</Button>
+          <h3>{f.title}</h3>
+          <p>{f.content}</p>
+          <Button variant="primary">more info</Button>
         </div>
       </article>
     );

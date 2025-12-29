@@ -13,7 +13,6 @@ This is a solution to the [Bookmark landing page challenge on Frontend Mentor](h
   - [My approach](#my-approach)
   - [What I learned](#what-i-learned)
   - [Continued development](#continued-development)
-  - [Useful resources](#useful-resources)
 - [Author](#author)
 
 ## Overview
@@ -43,10 +42,12 @@ Users should be able to:
 
 - Semantic HTML5 markup
 - CSS custom properties
+- CSS modules
 - Flexbox
 - CSS Grid
 - Mobile-first workflow
 - React
+- SASS
 
 ### My approach
 
@@ -62,18 +63,15 @@ CSS modules scope locally, a `.module.css` - or in this project as I use SASS, a
 
 CSS Grid can be used to maintain a consistent height between transitioned carousel items.
 
-Initially I was using `position: absolute` in the feature section to transition the different slides into the same space and it worked. Until I moved onto the next section below, and when I rendered the download section it appeared behind the slides of the feature section. I could have set a fixed height on the feature section to overcome this -
+Initially I was using `position: absolute` in the feature section to transition the different slides into the same space and it worked. Until I moved onto the next section below, and when I rendered the download section it appeared behind the slides of the feature section. I could have set a fixed height on the feature section to overcome this - however I found the solution of using CSS Grid solved this problem without having to set a fixed height. This keeps the required space of the tallest slide, even if it is not the active tab.
 
 ### Continued development
 
-In the next project I will use 'utility classes' for those common, reused style rules.
-
-I will also improve my Git workflow - when to commit changes and what the commit messages actually contain.
-
-### Useful resources
+- I will work on cleaner and clearer CSS/SASS, including improved semantic variable names and sorted styles.
+- Use of 'utility classes' for those common, reused style rules.
+- Improved Git workflow - when to commit changes and what the commit messages actually contain.
 
 ## Author
 
-- Website - [Add your name here](https://www.your-site.com)
-- Frontend Mentor - [@yourusername](https://www.frontendmentor.io/profile/yourusername)
-- Twitter - [@yourusername](https://www.twitter.com/yourusername)
+- Frontend Mentor - [@s2i61m97o](https://www.frontendmentor.io/profile/s2i61m97o)
+- Twitter - [@mattyjsimmo](https://www.twitter.com/mattyjsimmo)

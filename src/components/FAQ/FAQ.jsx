@@ -1,31 +1,9 @@
 import Button from "../Button/Button";
 import Toggle from "../component-assets/Toggle";
 import styles from "./FAQ.module.scss";
+import faqData from "../../assets/faq";
 
 export default function FAQ() {
-  const faqData = [
-    {
-      question: "What is Bookmark?",
-      answer:
-        "Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.",
-    },
-    {
-      question: "How can I request a new browser?",
-      answer:
-        "Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.",
-    },
-    {
-      question: "Is there a mobile app?",
-      answer:
-        "Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.",
-    },
-    {
-      question: "What about other Chromium browsers?",
-      answer:
-        "Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet. Vivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdie tVivamus luctus eros aliquet convallis ultricies. Mauris augue massa, ultricies non ligula. Suspendisse imperdiet.",
-    },
-  ];
-
   const faqItems = faqData.map((faq) => {
     return (
       <span key={faq.question}>
